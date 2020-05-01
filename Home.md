@@ -1,6 +1,6 @@
 # About Periscope
 
-Welcome to the Periscope wiki! Periscope is a framework for writing custom debugging visualizers for Visual Studio. This is an overview of Periscope's components.
+Periscope is a framework for writing custom debugging visualizers for Visual Studio. This is an overview of Periscope's components.
 
 ## Base types
 
@@ -51,12 +51,3 @@ Ideally, the command would actually add the watch, instead of just copying the n
 This command allows your view-model to request a new window be opened, with a possibly modified config.
 
 ![OpenInNewWindow command](open-in-new-window-command.gif)
-
------
-
-TODO Additional pages:
-
-* How-to implement a new visualizer - see demo visualizer for results
-* Reference
-* Description of project structure
-* Describe the lifecycle -- get assembly name, read assembly-specific config, create window, pass config into window, get back response, build datacontext from response; repeat
