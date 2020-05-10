@@ -2,8 +2,7 @@
 
 ## Periscope
 
-* Incorporate settings persistence code (from ANTLR visualizer) into Periscope
-* Update notification
+* New-version notification
 
 Additional wiki pages:
 
@@ -14,7 +13,6 @@ Additional wiki pages:
 
 ## ExpressionTreeVisualizer
 
-* leverage settings persistence from Periscope
 * update wiki screenshots
 * standalone app, using test objects library
 
