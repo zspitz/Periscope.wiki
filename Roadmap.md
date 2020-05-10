@@ -3,6 +3,7 @@
 ## Periscope
 
 * New-version notification
+* Demo visualizer for dates ([#9](https://github.com/zspitz/Periscope/issues/9))
 
 Additional wiki pages:
 
@@ -25,4 +26,4 @@ Additional wiki pages:
 
 ## Type hierarchy visualizer
 
-## Roslyn SyntaxNode visualizer
+## Roslyn SyntaxNode visualizer ([roslyn#1680](https://github.com/dotnet/roslyn/issues/1680))
