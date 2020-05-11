@@ -27,3 +27,11 @@ Additional wiki pages:
 ## Type hierarchy visualizer
 
 ## Roslyn SyntaxNode visualizer ([roslyn#1680](https://github.com/dotnet/roslyn/issues/1680))
+
+<details>
+<summary>(Some related links)</summary>
+
+* SyntaxViewer [EULA](https://github.com/dotnet/roslyn-sdk/blob/master/src/VisualStudio.Roslyn.SDK/EULA.rtf) and [source](https://github.com/dotnet/roslyn-sdk/tree/master/src/VisualStudio.Roslyn.SDK/SyntaxVisualizer)
+* [Wiki page](https://github.com/dotnet/roslyn/wiki/Syntax-Visualizer)
+
+</details>
