@@ -2,7 +2,6 @@
 
 ## Periscope
 
-* New-version notification
 * Demo visualizer for dates ([#9](https://github.com/zspitz/Periscope/issues/9))
 
 Additional wiki pages:
