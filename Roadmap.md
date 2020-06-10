@@ -2,8 +2,7 @@
 
 ## Periscope
 
-* Incorporate settings persistence code (from ANTLR visualizer) into Periscope
-* Update notification
+* Demo visualizer for dates ([#9](https://github.com/zspitz/Periscope/issues/9))
 
 Additional wiki pages:
 
@@ -14,7 +13,6 @@ Additional wiki pages:
 
 ## ExpressionTreeVisualizer
 
-* leverage settings persistence from Periscope
 * update wiki screenshots
 * standalone app, using test objects library
 
@@ -27,4 +25,12 @@ Additional wiki pages:
 
 ## Type hierarchy visualizer
 
-## Roslyn SyntaxNode visualizer
+## Roslyn SyntaxNode visualizer ([roslyn#1680](https://github.com/dotnet/roslyn/issues/1680))
+
+<details>
+<summary>(Some related links)</summary>
+
+* SyntaxViewer [EULA](https://github.com/dotnet/roslyn-sdk/blob/master/src/VisualStudio.Roslyn.SDK/EULA.rtf) and [source](https://github.com/dotnet/roslyn-sdk/tree/master/src/VisualStudio.Roslyn.SDK/SyntaxVisualizer)
+* [Wiki page](https://github.com/dotnet/roslyn/wiki/Syntax-Visualizer)
+
+</details>
