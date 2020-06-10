@@ -1,53 +1,30 @@
 # About Periscope
 
-Periscope is a framework for writing custom debugging visualizers for Visual Studio. This is an overview of Periscope's components.
+> A **periscope** is an instrument for observation over, around or through an object, obstacle or condition that prevents direct line-of-sight observation from an observer's current position. ([Wikipedia](https://en.wikipedia.org/wiki/Periscope))
 
-## Base types
+Visual Studio provides an API that enables writing custom visualizers for specific types. The custom visualizer can focus on a specific object which exists in the debuggee side, and bring certain parts into better focus on the debugger side.
 
-The types described here are generally abstract types, with methods that need to be overridden for a given visualizer. This project has a simple demo visualizer which shows what needs to be overridden; screenshots come from that visualizer.
+This project provides a common framework for custom debugging visualizers for Visual Studio. It currently provides the following:
 
-### **ConfigBase**
+* A **VisualizerBaseWindow** that manages the "pass object to debuggee using **TransferObject** / handle returned object in debugger" cycle
+* **CopyWatchExpression** command
+* Enables reuse of the same UI components outside of a visualizer
+* Persistence of window state between debug sessions; individual properties can be associated with generated key, such as the assembly name
+* Latest version checking
 
-This is the base type for the config object, which determines the current window's state, and which is passed to the debuggee side to get the needed data about the visualized expression.
+with the following planned features:
 
-### **VisualizerBase**
+* Access to more detail about the current source-code debugging environment, such as the [source expression](https://stackoverflow.com/questions/54749716/visualized-expression-in-custom-data-visualizer) or the [language of the source file](https://stackoverflow.com/questions/55954016/detect-source-language-at-runtime-from-within-debugging-visualizer).
 
-The base type for the visualizer. This opens a new window which inherits from **VisualizerWindowBase**, and passes the initial config to the window.
+This framework will be used in the following visualizers:
 
-### **VisualizerWindowBase**
+| Visualizer | targets | status | Periscope usage |
+| --- | --- | --- | --- |
+| [Expression Tree Visualizer](https://github.com/zspitz/ExpressionTreeVisualizer) | Expression trees etc. | Available | In progress |
+| [ANTLR Parse Tree Visualizer](https://github.com/zspitz/ANTLR4ParseTreeVisualizer) | ANTLR parse trees | Available | Pending |
+| Type hierarchy visualizer | `System.Type` | Planned | Pending |
+| Roslyn Syntax Node visualizer | Roslyn syntax nodes | Planned | Pending |
 
-The base class for the visualizer window. This adds the following UI elements to the window chrome:
+## Usage
 
-![VisualizerWindowBase chrome](visualizer-window-chrome.png)
-
-1. **Expression textbox** shows the current expression being visualized. Note that the visualizer API doesn't expose the actual expression (see [here](https://developercommunity.visualstudio.com/idea/503782/api-for-visualized-expression-in-custom-visualizer.html) and [here](https://stackoverflow.com/questions/54749716/visualized-expression-in-custom-data-visualizer)), so when the visualizer needs the expression and it's empty, the user will be prompted:
-
-   ![Prompt for debugged expression](expression-prompt.png)
-
-   But the value can also be set directly in the textbox.
-
-2. **Settings link** shows a popup which can contain a view and view-model for the config object, specific to the visualizer.
-
-   ![Settings](settings.png)
-
-   When clicking out of the popup, the visualizer window will check if the config has been changed. If it has, the window will re-request data for the visualized expression, based on the new config.
-
-    ![Settings - usage](settings-popup.gif)
-
-## Commands
-
-These commands can be added to your view-model and triggered via binding.
-
-### **CopyWatchExpression** command
-
-This command takes a format string into which the initial visualized expression is plugged in. The resulting format string is then copied to the clipboard.
-
-![CopyWatchExpression command](copy-watch-expression-command.gif)
-
-Ideally, the command would actually add the watch, instead of just copying the necessary expression to the clipboard; tracked under [#2](https://github.com/zspitz/Periscope/issues/2).
-
-### **OpenInNewWindow** command
-
-This command allows your view-model to request a new window be opened, with a possibly modified config.
-
-![OpenInNewWindow command](open-in-new-window-command.gif)
+The source code in this repo and in the Periscope.Debuggee repo is intended to be consumed as a Git submodule of the parent visualizer's repo, [for a number of reasons](https://github.com/zspitz/Periscope/issues/17).
