@@ -2,7 +2,7 @@
 
 ## Periscope
 
-* Demo visualizer for dates ([#9](https://github.com/zspitz/Periscope/issues/9))
+* simple visualizer for System.Random
 * Rework functionality into base classes, because we're now using Periscope and Periscope.Debuggee as embedded source code instead of a separate DLL.
 
 Additional wiki pages:
@@ -23,8 +23,11 @@ Additional wiki pages:
 * publish UI components to NuGet
 * update screenshots
 * split UI components from visualizer, for standalone app
+* update ANTLR tools documentation
 
 ## Type hierarchy visualizer
+
+## DateTime visualizer ([#9](https://github.com/zspitz/Periscope/issues/9))
 
 ## Roslyn SyntaxNode visualizer ([roslyn#1680](https://github.com/dotnet/roslyn/issues/1680))
 
