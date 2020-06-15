@@ -9,12 +9,12 @@ Additional wiki pages:
 * Description of project structure
 * Describe the lifecycle -- get assembly name, read assembly-specific config, create window, pass config into window, get back response, build datacontext from response; repeat
 
-## ExpressionTreeVisualizer
+## [ExpressionTreeVisualizer](https://github.com/zspitz/ExpressionTreeVisualizer)
 
 * update wiki screenshots
 * standalone app, using test objects library
 
-## ANTLR visualizer
+## [ANTLR visualizer](https://github.com/zspitz/ANTLR4ParseTreeVisualizer)
 
 * reconstruct visualizer to use Periscope
 * publish UI components to NuGet
