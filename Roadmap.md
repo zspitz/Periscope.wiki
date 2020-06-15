@@ -1,10 +1,5 @@
 # Roadmap for Periscope and related projects
 
-## Periscope
-
-* simple visualizer for System.Random
-* Rework functionality into base classes, because we're now using Periscope and Periscope.Debuggee as embedded source code instead of a separate DLL.
-
 Additional wiki pages:
 
 * How-to implement a new visualizer - see demo visualizer for results
