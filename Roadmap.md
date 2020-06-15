@@ -22,7 +22,7 @@ Additional wiki pages:
 * split UI components from visualizer, for standalone app
 * update ANTLR tools documentation
 
-## Type hierarchy visualizer
+## Type hierarchy visualizer ([#20](https://github.com/zspitz/Periscope/issues/20))
 
 ## DateTime visualizer ([#9](https://github.com/zspitz/Periscope/issues/9))
 
