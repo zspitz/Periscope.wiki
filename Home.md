@@ -30,3 +30,13 @@ This framework will be used in the following visualizers:
 ## Usage
 
 The source code in this repo and in the Periscope.Debuggee repo is intended to be consumed as a Git submodule of the parent visualizer's repo, [for a number of reasons](https://github.com/zspitz/Periscope/issues/17).
+
+In order to target frameworks other than .NET Framework, you need to create two projects -- one to be injected into the debuggee process, and the other to be run in the context of Visual Studio. Run the following command in the folder of the debuggee-side project:
+
+    git submodule add https://github.com/zspitz/Periscope.Debuggee.git
+
+and the following command in the folder of the debugger-side project:
+
+    git submodule add https://github.com/zspitz/Periscope.git
+
+These commands create [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) containing the source code from Periscope.Debugge and Periscope respectively.
