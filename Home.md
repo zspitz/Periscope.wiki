@@ -21,7 +21,7 @@ This framework will be used in the following visualizers:
 | Visualizer | targets | status | Periscope usage |
 | --- | --- | --- | --- |
 | [Expression Tree Visualizer](https://github.com/zspitz/ExpressionTreeVisualizer) | Expression trees etc. | Available | In progress |
-| [ANTLR Parse Tree Visualizer](https://github.com/zspitz/ANTLR4ParseTreeVisualizer) | ANTLR parse trees | Available | Pending |
+| [ANTLR Parse Tree Visualizer](https://github.com/zspitz/ANTLR4ParseTreeVisualizer) | ANTLR parse trees<br/>`string` | Available | Pending |
 | Type hierarchy visualizer | `System.Type` | Planned | Pending |
 | Roslyn Syntax Node visualizer | Roslyn syntax nodes | Planned | Pending |
 | [Periscope.Demo](https://github.com/zspitz/Periscope.Demo) | `System.Random` | Available | Complete |
