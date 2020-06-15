@@ -40,3 +40,13 @@ and the following command in the folder of the debugger-side project:
     git submodule add https://github.com/zspitz/Periscope.git
 
 These commands create [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) containing the source code from Periscope.Debugge and Periscope respectively.
+
+## Requirements
+
+Note that the visualizer API allows you to target one or more of the following framework sets:
+
+- .NET Framework >= 2.0 
+- .NET Standard >= 2.0
+- .NET Core >= 1.0
+
+However, Periscope's [assembly loader](https://github.com/zspitz/Periscope.Debuggee/blob/master/SubfolderAssemblyResolver.cs) only supports .NET Core >= 2.0. If there's a need we can make it conditionally available only for .NET Standard and .NET Framework.
