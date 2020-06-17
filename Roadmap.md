@@ -24,7 +24,9 @@ Additional wiki pages:
 
 ## Type hierarchy visualizer ([#20](https://github.com/zspitz/Periscope/issues/20))
 
-## DateTime visualizer ([#9](https://github.com/zspitz/Periscope/issues/9))
+## [DateTime visualizer](https://github.com/zspitz/DateTimeVisualizer)
+
+For pending tasks, see https://github.com/zspitz/DateTimeVisualizer/issues/3.
 
 ## Roslyn SyntaxNode visualizer ([roslyn#1680](https://github.com/dotnet/roslyn/issues/1680))
 
