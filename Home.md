@@ -11,6 +11,7 @@ This project provides a common framework for custom debugging visualizers for Vi
 * Enables reuse of the same UI components outside of a visualizer
 * Persistence of window state between debug sessions; individual properties can be associated with generated key, such as the assembly name
 * Latest version checking
+* Exception handling on the debuggee side
 
 with the following planned features:
 
