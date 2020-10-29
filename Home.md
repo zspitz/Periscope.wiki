@@ -16,6 +16,7 @@ This project provides a common framework for custom debugging visualizers for Vi
 with the following planned features:
 
 * Access to more detail about the current source-code debugging environment, such as the [source expression](https://stackoverflow.com/questions/54749716/visualized-expression-in-custom-data-visualizer) or the [language of the source file](https://stackoverflow.com/questions/55954016/detect-source-language-at-runtime-from-within-debugging-visualizer).
+* Theming, with light, dark or VS modes (in which theme information is taken from VS)
 
 This framework will be used in the following visualizers:
 
