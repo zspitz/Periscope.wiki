@@ -19,7 +19,7 @@ with the following planned features:
 
 This framework will be used in the following visualizers:
 
-| Visualizer | targets | status | Periscope usage |
+| Visualizer | Targets | Project status | Usage of Periscope |
 | --- | --- | --- | --- |
 | [Expression Tree Visualizer](https://github.com/zspitz/ExpressionTreeVisualizer) | Expression trees etc. | Available | Complete |
 | [ANTLR Parse Tree Visualizer](https://github.com/zspitz/ANTLR4ParseTreeVisualizer) | ANTLR parse trees<br/>`string` | Available | Pending |
